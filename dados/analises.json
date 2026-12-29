@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-28T23:03:49.074986+00:00",
-  "gerado_em_brasilia": "2026-12-28T20:03:49.075002-03:00",
+  "gerado_em_utc": "2026-12-29T04:40:23.539874+00:00",
+  "gerado_em_brasilia": "2026-12-29T01:40:23.539893-03:00",
   "fonte": "Yahoo Finance chart API; dados diários, sujeitos a atraso/indisponibilidade",
   "ativos_configurados": [
     "ABEV3",
@@ -99,7 +99,7 @@
           "mme200": 15.484909343883393,
           "atr14": 0.06071444920131138,
           "volume": 0.0,
-          "volume_medio20": 1144700.0,
+          "volume_medio20": 1146250.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -163,7 +163,7 @@
           "mme200": 27.287712524199005,
           "atr14": 0.1857144492013114,
           "volume": 0.0,
-          "volume_medio20": 217330.0,
+          "volume_medio20": 201390.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -176,7 +176,7 @@
           "mme200": 27.10554907316607,
           "atr14": 0.0764286858694894,
           "volume": 0.0,
-          "volume_medio20": 71310.0,
+          "volume_medio20": 71210.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -227,7 +227,7 @@
           "mme200": 11.235009702572327,
           "atr14": 0.11285706928798131,
           "volume": 0.0,
-          "volume_medio20": 386385.0,
+          "volume_medio20": 325150.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -240,7 +240,7 @@
           "mme200": 10.159505969828,
           "atr14": 0.054999896458217075,
           "volume": 0.0,
-          "volume_medio20": 173940.0,
+          "volume_medio20": 111360.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -291,7 +291,7 @@
           "mme200": 4.309939466781872,
           "atr14": 0.054999981607709615,
           "volume": 0.0,
-          "volume_medio20": 36170.0,
+          "volume_medio20": 36250.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -304,7 +304,7 @@
           "mme200": 4.145237287213827,
           "atr14": 0.027857133320399692,
           "volume": 0.0,
-          "volume_medio20": 10005.0,
+          "volume_medio20": 9855.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -355,7 +355,7 @@
           "mme200": 10.202663548766235,
           "atr14": 0.09499992643083845,
           "volume": 0.0,
-          "volume_medio20": 1595215.0,
+          "volume_medio20": 1596470.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -368,7 +368,7 @@
           "mme200": 10.086625010611614,
           "atr14": 0.039285591670445034,
           "volume": 0.0,
-          "volume_medio20": 140165.0,
+          "volume_medio20": 139110.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -419,7 +419,7 @@
           "mme200": 11.981597635888958,
           "atr14": 0.09285708836146764,
           "volume": 0.0,
-          "volume_medio20": 176725.0,
+          "volume_medio20": 168575.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -432,7 +432,7 @@
           "mme200": 11.863296830881016,
           "atr14": 0.05071408408028739,
           "volume": 0.0,
-          "volume_medio20": 74755.0,
+          "volume_medio20": 74675.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -483,7 +483,7 @@
           "mme200": 15.382552728384596,
           "atr14": 0.14642865317208478,
           "volume": 0.0,
-          "volume_medio20": 3575545.0,
+          "volume_medio20": 3586100.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -496,7 +496,7 @@
           "mme200": 15.188570676789958,
           "atr14": 0.050714424678257534,
           "volume": 0.0,
-          "volume_medio20": 1137030.0,
+          "volume_medio20": 1136945.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -547,7 +547,7 @@
           "mme200": 15.459736848128607,
           "atr14": 0.08285720007760185,
           "volume": 0.0,
-          "volume_medio20": 1830355.0,
+          "volume_medio20": 1840035.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -560,7 +560,7 @@
           "mme200": 14.787759892583608,
           "atr14": 0.037142889840262275,
           "volume": 0.0,
-          "volume_medio20": 457420.0,
+          "volume_medio20": 456885.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -611,7 +611,7 @@
           "mme200": 13.127588178717305,
           "atr14": 0.06857136317661842,
           "volume": 0.0,
-          "volume_medio20": 1159890.0,
+          "volume_medio20": 1088810.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -624,7 +624,7 @@
           "mme200": 12.929591577430752,
           "atr14": 0.030714035034179688,
           "volume": 0.0,
-          "volume_medio20": 813620.0,
+          "volume_medio20": 737965.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -675,7 +675,7 @@
           "mme200": 14.35116398977628,
           "atr14": 0.0828573363167899,
           "volume": 0.0,
-          "volume_medio20": 4295080.0,
+          "volume_medio20": 4253340.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -688,7 +688,7 @@
           "mme200": 14.098359065995432,
           "atr14": 0.04285710198538644,
           "volume": 0.0,
-          "volume_medio20": 1381025.0,
+          "volume_medio20": 1331280.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -739,7 +739,7 @@
           "mme200": 36.311372313773795,
           "atr14": 0.13357080732073104,
           "volume": 0.0,
-          "volume_medio20": 194385.0,
+          "volume_medio20": 195565.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -752,7 +752,7 @@
           "mme200": 36.007114933868074,
           "atr14": 0.06285667419433594,
           "volume": 0.0,
-          "volume_medio20": 73370.0,
+          "volume_medio20": 73305.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -803,7 +803,7 @@
           "mme200": 3.770782093860888,
           "atr14": 0.03428568158830915,
           "volume": 0.0,
-          "volume_medio20": 508560.0,
+          "volume_medio20": 506320.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -816,7 +816,7 @@
           "mme200": 3.809612987661883,
           "atr14": 0.015714270727975026,
           "volume": 0.0,
-          "volume_medio20": 118915.0,
+          "volume_medio20": 117460.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -867,7 +867,7 @@
           "mme200": 55.38559556598647,
           "atr14": 0.3471429007393973,
           "volume": 0.0,
-          "volume_medio20": 417145.0,
+          "volume_medio20": 417735.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -931,7 +931,7 @@
           "mme200": 15.845366575306652,
           "atr14": 0.08071415764944868,
           "volume": 0.0,
-          "volume_medio20": 146350.0,
+          "volume_medio20": 145175.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -944,7 +944,7 @@
           "mme200": 14.97142486807187,
           "atr14": 0.039285591670445034,
           "volume": 0.0,
-          "volume_medio20": 46235.0,
+          "volume_medio20": 44650.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -995,7 +995,7 @@
           "mme200": 2.0261127088048174,
           "atr14": 0.0457142846924918,
           "volume": 0.0,
-          "volume_medio20": 365770.0,
+          "volume_medio20": 360435.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1008,7 +1008,7 @@
           "mme200": 1.7941637000080204,
           "atr14": 0.018571419375283376,
           "volume": 0.0,
-          "volume_medio20": 115995.0,
+          "volume_medio20": 112980.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1059,7 +1059,7 @@
           "mme200": 11.059026926841256,
           "atr14": 0.055714198521205356,
           "volume": 0.0,
-          "volume_medio20": 634260.0,
+          "volume_medio20": 637565.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1072,7 +1072,7 @@
           "mme200": 11.015607900367973,
           "atr14": 0.026428631373814175,
           "volume": 0.0,
-          "volume_medio20": 126635.0,
+          "volume_medio20": 126620.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1123,7 +1123,7 @@
           "mme200": 4.916002350578405,
           "atr14": 0.04714291436331613,
           "volume": 0.0,
-          "volume_medio20": 290690.0,
+          "volume_medio20": 289360.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1136,7 +1136,7 @@
           "mme200": 4.846827346295239,
           "atr14": 0.01714294297354562,
           "volume": 0.0,
-          "volume_medio20": 61795.0,
+          "volume_medio20": 60030.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1187,7 +1187,7 @@
           "mme200": 1.765700625300258,
           "atr14": 0.01928574698311945,
           "volume": 0.0,
-          "volume_medio20": 2375100.0,
+          "volume_medio20": 2375875.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1200,7 +1200,7 @@
           "mme200": 1.7319341459472517,
           "atr14": 0.012142905167170934,
           "volume": 0.0,
-          "volume_medio20": 399855.0,
+          "volume_medio20": 399690.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1251,7 +1251,7 @@
           "mme200": 42.813693167447475,
           "atr14": 0.1699995313371941,
           "volume": 0.0,
-          "volume_medio20": 92250.0,
+          "volume_medio20": 86330.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1264,7 +1264,7 @@
           "mme200": 42.118150630617,
           "atr14": 0.0821432386125837,
           "volume": 0.0,
-          "volume_medio20": 22540.0,
+          "volume_medio20": 22510.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1315,7 +1315,7 @@
           "mme200": 3.2901874614496,
           "atr14": 0.037857225963047574,
           "volume": 0.0,
-          "volume_medio20": 1386700.0,
+          "volume_medio20": 1389130.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1328,7 +1328,7 @@
           "mme200": 3.1615418660955004,
           "atr14": 0.01785719394683838,
           "volume": 0.0,
-          "volume_medio20": 310220.0,
+          "volume_medio20": 309690.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1379,7 +1379,7 @@
           "mme200": 3.2159244380669523,
           "atr14": 0.061428597995213066,
           "volume": 0.0,
-          "volume_medio20": 1437980.0,
+          "volume_medio20": 1443390.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1392,7 +1392,7 @@
           "mme200": 2.9256781950368707,
           "atr14": 0.030000107628958567,
           "volume": 0.0,
-          "volume_medio20": 447895.0,
+          "volume_medio20": 445730.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1443,7 +1443,7 @@
           "mme200": 0.7182967088015033,
           "atr14": 0.009999990463256836,
           "volume": 0.0,
-          "volume_medio20": 248415.0,
+          "volume_medio20": 250570.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1456,7 +1456,7 @@
           "mme200": 0.6339669289492547,
           "atr14": 0.009999990463256836,
           "volume": 0.0,
-          "volume_medio20": 38305.0,
+          "volume_medio20": 35600.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1507,7 +1507,7 @@
           "mme200": 20.40695548892292,
           "atr14": 0.15357140132359046,
           "volume": 0.0,
-          "volume_medio20": 288735.0,
+          "volume_medio20": 288855.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1571,7 +1571,7 @@
           "mme200": 4.622794596270952,
           "atr14": 0.043571369988577704,
           "volume": 0.0,
-          "volume_medio20": 247845.0,
+          "volume_medio20": 248080.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1584,7 +1584,7 @@
           "mme200": 4.263493735926046,
           "atr14": 0.021428516932896206,
           "volume": 0.0,
-          "volume_medio20": 97915.0,
+          "volume_medio20": 97910.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1635,7 +1635,7 @@
           "mme200": 26.046444230825532,
           "atr14": 0.1150003160749163,
           "volume": 0.0,
-          "volume_medio20": 105665.0,
+          "volume_medio20": 105850.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1648,7 +1648,7 @@
           "mme200": 25.96553697978069,
           "atr14": 0.04500021253313337,
           "volume": 0.0,
-          "volume_medio20": 30195.0,
+          "volume_medio20": 30040.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -1699,7 +1699,7 @@
           "mme200": 50.55201908386214,
           "atr14": 0.2878576006208137,
           "volume": 0.0,
-          "volume_medio20": 158185.0,
+          "volume_medio20": 158410.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1763,7 +1763,7 @@
           "mme200": 27.395519626166717,
           "atr14": 0.15357099260602677,
           "volume": 0.0,
-          "volume_medio20": 351775.0,
+          "volume_medio20": 353580.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1891,7 +1891,7 @@
           "mme200": 35.5172406936041,
           "atr14": 0.2099999019077846,
           "volume": 0.0,
-          "volume_medio20": 368590.0,
+          "volume_medio20": 362055.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1955,7 +1955,7 @@
           "mme200": 9.90772090360174,
           "atr14": 0.06642838886805968,
           "volume": 0.0,
-          "volume_medio20": 136055.0,
+          "volume_medio20": 110325.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -1968,7 +1968,7 @@
           "mme200": 9.513559971838054,
           "atr14": 0.030714035034179688,
           "volume": 0.0,
-          "volume_medio20": 48555.0,
+          "volume_medio20": 22495.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2019,7 +2019,7 @@
           "mme200": 22.071469161824997,
           "atr14": 0.1335712160382952,
           "volume": 0.0,
-          "volume_medio20": 462135.0,
+          "volume_medio20": 462515.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2032,7 +2032,7 @@
           "mme200": 21.801911135825726,
           "atr14": 0.06428568703787667,
           "volume": 0.0,
-          "volume_medio20": 33025.0,
+          "volume_medio20": 32960.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2083,7 +2083,7 @@
           "mme200": 24.769312161945056,
           "atr14": 0.13642842429024832,
           "volume": 0.0,
-          "volume_medio20": 273215.0,
+          "volume_medio20": 276595.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2096,7 +2096,7 @@
           "mme200": 24.488426261920313,
           "atr14": 0.058570998055594306,
           "volume": 0.0,
-          "volume_medio20": 54915.0,
+          "volume_medio20": 54765.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2160,7 +2160,7 @@
           "mme200": 11.013128488794274,
           "atr14": 0.031428473336356025,
           "volume": 0.0,
-          "volume_medio20": 99035.0,
+          "volume_medio20": 98615.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2211,7 +2211,7 @@
           "mme200": 5.989375777119145,
           "atr14": 0.09857140268598284,
           "volume": 0.0,
-          "volume_medio20": 813125.0,
+          "volume_medio20": 816245.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2224,7 +2224,7 @@
           "mme200": 5.512557769149163,
           "atr14": 0.0335714476449149,
           "volume": 0.0,
-          "volume_medio20": 150815.0,
+          "volume_medio20": 149415.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2275,7 +2275,7 @@
           "mme200": 22.864928585242488,
           "atr14": 0.1428570066179548,
           "volume": 0.0,
-          "volume_medio20": 153150.0,
+          "volume_medio20": 117755.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2288,7 +2288,7 @@
           "mme200": 22.54177938544886,
           "atr14": 0.05142824990408761,
           "volume": 0.0,
-          "volume_medio20": 74485.0,
+          "volume_medio20": 38765.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2339,7 +2339,7 @@
           "mme200": 23.115850319319385,
           "atr14": 0.16357122148786324,
           "volume": 0.0,
-          "volume_medio20": 137285.0,
+          "volume_medio20": 137290.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2403,7 +2403,7 @@
           "mme200": 61.29640005125893,
           "atr14": 0.4150000980922149,
           "volume": 0.0,
-          "volume_medio20": 163125.0,
+          "volume_medio20": 111080.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2416,7 +2416,7 @@
           "mme200": 59.7411323728411,
           "atr14": 0.16142899649483816,
           "volume": 0.0,
-          "volume_medio20": 66170.0,
+          "volume_medio20": 35855.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2467,7 +2467,7 @@
           "mme200": 13.004380772671544,
           "atr14": 0.061428546905517835,
           "volume": 0.0,
-          "volume_medio20": 1048345.0,
+          "volume_medio20": 1055675.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2480,7 +2480,7 @@
           "mme200": 12.747902225664813,
           "atr14": 0.03142860957554409,
           "volume": 0.0,
-          "volume_medio20": 181640.0,
+          "volume_medio20": 181505.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2531,7 +2531,7 @@
           "mme200": 39.60018207616725,
           "atr14": 0.18285751342773438,
           "volume": 0.0,
-          "volume_medio20": 950515.0,
+          "volume_medio20": 954105.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2595,7 +2595,7 @@
           "mme200": 14.928989962686137,
           "atr14": 0.09928580692836217,
           "volume": 0.0,
-          "volume_medio20": 399530.0,
+          "volume_medio20": 401940.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2608,7 +2608,7 @@
           "mme200": 13.91550529102462,
           "atr14": 0.030000005449567522,
           "volume": 0.0,
-          "volume_medio20": 76385.0,
+          "volume_medio20": 76370.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2659,7 +2659,7 @@
           "mme200": 9.13573649227831,
           "atr14": 0.06642859322684151,
           "volume": 0.0,
-          "volume_medio20": 1400495.0,
+          "volume_medio20": 1406185.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2672,7 +2672,7 @@
           "mme200": 8.733296485942368,
           "atr14": 0.027142865317208425,
           "volume": 0.0,
-          "volume_medio20": 319285.0,
+          "volume_medio20": 319195.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2723,7 +2723,7 @@
           "mme200": 3.249489003632209,
           "atr14": 0.04071429797581264,
           "volume": 0.0,
-          "volume_medio20": 294430.0,
+          "volume_medio20": 297135.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2787,7 +2787,7 @@
           "mme200": 8.878461479870374,
           "atr14": 0.28357110704694477,
           "volume": 0.0,
-          "volume_medio20": 3894790.0,
+          "volume_medio20": 3899520.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2800,7 +2800,7 @@
           "mme200": 8.801501273575326,
           "atr14": 0.2049997193472726,
           "volume": 0.0,
-          "volume_medio20": 1576715.0,
+          "volume_medio20": 1576385.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2851,7 +2851,7 @@
           "mme200": 5.028319558643956,
           "atr14": 0.05785713876996722,
           "volume": 0.0,
-          "volume_medio20": 1114785.0,
+          "volume_medio20": 1119380.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2864,7 +2864,7 @@
           "mme200": 4.79368853916875,
           "atr14": 0.030714307512555803,
           "volume": 0.0,
-          "volume_medio20": 396415.0,
+          "volume_medio20": 396015.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -2915,7 +2915,7 @@
           "mme200": 28.193189500771606,
           "atr14": 0.21785695212227957,
           "volume": 0.0,
-          "volume_medio20": 350300.0,
+          "volume_medio20": 350690.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2979,7 +2979,7 @@
           "mme200": 3.7605233724879907,
           "atr14": 0.07142855439867295,
           "volume": 0.0,
-          "volume_medio20": 988255.0,
+          "volume_medio20": 988660.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -2992,7 +2992,7 @@
           "mme200": 3.967151066416048,
           "atr14": 0.039285625730242045,
           "volume": 0.0,
-          "volume_medio20": 243855.0,
+          "volume_medio20": 243655.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3043,7 +3043,7 @@
           "mme200": 47.04096218355962,
           "atr14": 0.23928560529436332,
           "volume": 0.0,
-          "volume_medio20": 388995.0,
+          "volume_medio20": 395630.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3056,7 +3056,7 @@
           "mme200": 46.01261302692159,
           "atr14": 0.10928617204938616,
           "volume": 0.0,
-          "volume_medio20": 114785.0,
+          "volume_medio20": 114690.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3107,7 +3107,7 @@
           "mme200": 41.67193591714338,
           "atr14": 0.22499983651297434,
           "volume": 0.0,
-          "volume_medio20": 4883430.0,
+          "volume_medio20": 4888485.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3120,7 +3120,7 @@
           "mme200": 40.77934895530675,
           "atr14": 0.10785702296665736,
           "volume": 0.0,
-          "volume_medio20": 1488685.0,
+          "volume_medio20": 1488540.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3171,7 +3171,7 @@
           "mme200": 9.95546584825785,
           "atr14": 0.06571449552263557,
           "volume": 0.0,
-          "volume_medio20": 71105.0,
+          "volume_medio20": 71400.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3184,7 +3184,7 @@
           "mme200": 9.871416659337944,
           "atr14": 0.029285567147391185,
           "volume": 0.0,
-          "volume_medio20": 15590.0,
+          "volume_medio20": 15550.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3235,7 +3235,7 @@
           "mme200": 15.937046709786511,
           "atr14": 0.12857157843453595,
           "volume": 0.0,
-          "volume_medio20": 570090.0,
+          "volume_medio20": 537280.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3299,7 +3299,7 @@
           "mme200": 36.76375288716171,
           "atr14": 0.20999962942940847,
           "volume": 0.0,
-          "volume_medio20": 261710.0,
+          "volume_medio20": 262955.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3363,7 +3363,7 @@
           "mme200": 29.425201272093105,
           "atr14": 0.2571427481515067,
           "volume": 0.0,
-          "volume_medio20": 920010.0,
+          "volume_medio20": 920100.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3427,7 +3427,7 @@
           "mme200": 26.920178398284406,
           "atr14": 0.11428574153355164,
           "volume": 0.0,
-          "volume_medio20": 168695.0,
+          "volume_medio20": 169295.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3440,7 +3440,7 @@
           "mme200": 26.704559836505904,
           "atr14": 0.03928579602922712,
           "volume": 0.0,
-          "volume_medio20": 20875.0,
+          "volume_medio20": 20385.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3491,7 +3491,7 @@
           "mme200": 27.91117574923496,
           "atr14": 0.16428565979003906,
           "volume": 0.0,
-          "volume_medio20": 510070.0,
+          "volume_medio20": 513030.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3504,7 +3504,7 @@
           "mme200": 27.536846325900306,
           "atr14": 0.061428615025111606,
           "volume": 0.0,
-          "volume_medio20": 110015.0,
+          "volume_medio20": 109975.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3555,7 +3555,7 @@
           "mme200": 49.82754950423808,
           "atr14": 0.2585705348423549,
           "volume": 0.0,
-          "volume_medio20": 235315.0,
+          "volume_medio20": 236565.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3568,7 +3568,7 @@
           "mme200": 48.189323460353414,
           "atr14": 0.08857073102678571,
           "volume": 0.0,
-          "volume_medio20": 57600.0,
+          "volume_medio20": 57575.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3619,7 +3619,7 @@
           "mme200": 39.31853225555368,
           "atr14": 0.1685706547328404,
           "volume": 0.0,
-          "volume_medio20": 159115.0,
+          "volume_medio20": 118735.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3632,7 +3632,7 @@
           "mme200": 38.77797597155999,
           "atr14": 0.09071377345493861,
           "volume": 0.0,
-          "volume_medio20": 72940.0,
+          "volume_medio20": 32060.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3683,7 +3683,7 @@
           "mme200": 21.557594308193192,
           "atr14": 0.11000033787318537,
           "volume": 0.0,
-          "volume_medio20": 108875.0,
+          "volume_medio20": 108970.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3696,7 +3696,7 @@
           "mme200": 21.631000353218486,
           "atr14": 0.04214314052036831,
           "volume": 0.0,
-          "volume_medio20": 27770.0,
+          "volume_medio20": 27685.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3747,7 +3747,7 @@
           "mme200": 32.317754577702416,
           "atr14": 0.184999874659947,
           "volume": 0.0,
-          "volume_medio20": 241920.0,
+          "volume_medio20": 198665.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3760,7 +3760,7 @@
           "mme200": 31.349170331866063,
           "atr14": 0.08785711015973773,
           "volume": 0.0,
-          "volume_medio20": 81340.0,
+          "volume_medio20": 33930.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3811,7 +3811,7 @@
           "mme200": 31.663339583580534,
           "atr14": 0.18571458544049893,
           "volume": 0.0,
-          "volume_medio20": 212140.0,
+          "volume_medio20": 165250.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3824,7 +3824,7 @@
           "mme200": 31.676762311346373,
           "atr14": 0.07285731179373604,
           "volume": 0.0,
-          "volume_medio20": 88450.0,
+          "volume_medio20": 41285.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3875,7 +3875,7 @@
           "mme200": 4.756477409072411,
           "atr14": 0.044285706111363,
           "volume": 0.0,
-          "volume_medio20": 487590.0,
+          "volume_medio20": 488495.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3888,7 +3888,7 @@
           "mme200": 4.558944639101913,
           "atr14": 0.020714282989501953,
           "volume": 0.0,
-          "volume_medio20": 136720.0,
+          "volume_medio20": 136345.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -3939,7 +3939,7 @@
           "mme200": 57.027652423147856,
           "atr14": 0.25214276994977575,
           "volume": 0.0,
-          "volume_medio20": 614530.0,
+          "volume_medio20": 615785.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -3952,7 +3952,7 @@
           "mme200": 55.18162011066333,
           "atr14": 0.10500035967145648,
           "volume": 0.0,
-          "volume_medio20": 129855.0,
+          "volume_medio20": 129845.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -4003,7 +4003,7 @@
           "mme200": 2.8810511024006384,
           "atr14": 0.04857145036969866,
           "volume": 0.0,
-          "volume_medio20": 2975340.0,
+          "volume_medio20": 2312290.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -4016,7 +4016,7 @@
           "mme200": 2.817770732664569,
           "atr14": 0.0200000490461077,
           "volume": 0.0,
-          "volume_medio20": 813840.0,
+          "volume_medio20": 813405.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -4067,7 +4067,7 @@
           "mme200": 32.15525925843895,
           "atr14": 0.21571431841169084,
           "volume": 0.0,
-          "volume_medio20": 1758380.0,
+          "volume_medio20": 1746840.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -4080,7 +4080,7 @@
           "mme200": 32.12169560234895,
           "atr14": 0.09357139042445592,
           "volume": 0.0,
-          "volume_medio20": 654630.0,
+          "volume_medio20": 642435.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -4131,7 +4131,7 @@
           "mme200": 34.965365135810984,
           "atr14": 0.15928540910993202,
           "volume": 0.0,
-          "volume_medio20": 169525.0,
+          "volume_medio20": 156885.0,
           "tendencia": "ALTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -4144,7 +4144,7 @@
           "mme200": 35.60753532636708,
           "atr14": 0.05928584507533482,
           "volume": 0.0,
-          "volume_medio20": 43005.0,
+          "volume_medio20": 42960.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -4195,7 +4195,7 @@
           "mme200": 48.12332810792783,
           "atr14": 0.22285733904157365,
           "volume": 0.0,
-          "volume_medio20": 412255.0,
+          "volume_medio20": 360025.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -4208,7 +4208,7 @@
           "mme200": 47.13989812393288,
           "atr14": 0.0828568594796317,
           "volume": 0.0,
-          "volume_medio20": 111815.0,
+          "volume_medio20": 58835.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
@@ -4259,7 +4259,7 @@
           "mme200": 10.292010663221074,
           "atr14": 0.08999994822910866,
           "volume": 0.0,
-          "volume_medio20": 219210.0,
+          "volume_medio20": 219420.0,
           "tendencia": "BAIXA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         },
@@ -4272,7 +4272,7 @@
           "mme200": 10.035909388384326,
           "atr14": 0.05071428843906948,
           "volume": 0.0,
-          "volume_medio20": 76550.0,
+          "volume_medio20": 76480.0,
           "tendencia": "NEUTRA / MISTA",
           "fonte": "Yahoo Finance chart API; intraday sujeito a atraso, limites e indisponibilidade"
         }
